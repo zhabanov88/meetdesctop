@@ -173,8 +173,8 @@ The file syntax is as follows:
 
 ```json
 {
-  "Demo Rocket Chat": "https://demo.rocket.chat",
-  "Open Rocket Chat": "https://open.rocket.chat"
+  "Demo Rocket Chat": "https://meet.corp/",
+  "Open Rocket Chat": "https://meet.corp/"
 }
 ```
 
@@ -282,3 +282,4 @@ Released under the MIT license.
 [customization options]: https://github.com/electron-userland/electron-builder/wiki/Options
 
 [node-gyp install guide]: https://github.com/nodejs/node-gyp#installation
+# meetdesctop
